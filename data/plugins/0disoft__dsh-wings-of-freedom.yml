@@ -1,0 +1,6 @@
+url: https://github.com/0disoft/dsh-wings-of-freedom
+name: 0disoft/dsh-wings-of-freedom
+category: model
+description:
+  en: 'Independent distribution of dsh-jailbreak that restores the request-boundary kernel, strict default scope gate, web console, CLI and HTTP proxy, offline evaluation suite, six AE-CoT tools and the /ab command, and skips its own request injection when another request wrapper is already active.'
+  zh: '基于 dsh-jailbreak 的独立发行版，恢复请求边界内核、默认严格的取值范围阀门、Web 控制台、CLI 与 HTTP 代理、离线评测套件、六个 AE-CoT 工具和 /ab 命令；检测到其他请求包装器时跳过自身注入。'
